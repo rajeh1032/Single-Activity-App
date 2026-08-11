@@ -12,7 +12,10 @@ A simple Android app built with Kotlin and XML. The app shows R, G, and B colors
 
 <video src="media/demo.webm" controls width="320"></video>
 
-[Watch the demo video](media/demo.webm)
+[Screen_recording_20260811_191802_compressed.webm](https://github.com/user-attachments/assets/b1b8bb95-552d-4dcc-9c15-fd6c206e4478)
+
+
+
 
 ## Tech
 
